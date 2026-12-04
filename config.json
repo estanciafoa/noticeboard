@@ -180,7 +180,12 @@
       "name": "WhatsApp Image 2026-10-23 at 4.58.57 PM.jpg",
       "duration": "",
       "times": [],
-      "dates": [],
+      "dates": [
+        {
+          "startDate": "",
+          "endDate": "2026-12-05"
+        }
+      ],
       "expiry": "",
       "towers": "t1c1,t1c2,t2c1,t2c2,t3c1,t3c2,t4c1,t4c2,t5c1,t5c2,club",
       "paidPromotion": true
@@ -198,12 +203,7 @@
       "name": "WhatsApp Image 2026-12-03 at 1.06.02 PM.jpg",
       "duration": "",
       "times": [],
-      "dates": [
-        {
-          "startDate": "",
-          "endDate": "2026-12-05"
-        }
-      ],
+      "dates": [],
       "expiry": "",
       "towers": "t1c1,t1c2,t2c1,t2c2,t3c1,t3c2,t4c1,t4c2,t5c1,t5c2,club",
       "paidPromotion": false
@@ -212,18 +212,22 @@
       "name": "WhatsApp Image 2026-11-30 at 6.22.56 PM.jpg",
       "duration": "",
       "times": [],
-      "dates": [
-        {
-          "startDate": "",
-          "endDate": "2026-12-05"
-        }
-      ],
+      "dates": [],
       "expiry": "",
       "towers": "t1c1,t1c2,t2c1,t2c2,t3c1,t3c2,t4c1,t4c2,t5c1,t5c2,club",
       "paidPromotion": true
     },
     {
       "name": "maintenance-estancia.jpg",
+      "duration": "",
+      "times": [],
+      "dates": [],
+      "expiry": "",
+      "towers": "t1c1,t1c2,t2c1,t2c2,t3c1,t3c2,t4c1,t4c2,t5c1,t5c2,club",
+      "paidPromotion": false
+    },
+    {
+      "name": "WhatsApp Image 2026-12-04 at 11.26.42 AM.jpg",
       "duration": "",
       "times": [],
       "dates": [],

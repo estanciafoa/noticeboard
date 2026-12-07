@@ -183,7 +183,7 @@
       "dates": [
         {
           "startDate": "",
-          "endDate": "2026-12-05"
+          "endDate": ""
         }
       ],
       "expiry": "",
@@ -194,12 +194,7 @@
       "name": "IMG-20261016-WA0000(1).jpg.jpg",
       "duration": "",
       "times": [],
-      "dates": [
-        {
-          "startDate": "",
-          "endDate": "2026-12-12"
-        }
-      ],
+      "dates": [],
       "expiry": "",
       "towers": "t1c1,t1c2,t2c1,t2c2,t3c1,t3c2,t4c1,t4c2,t5c1,t5c2,club",
       "paidPromotion": true
@@ -232,15 +227,6 @@
       "paidPromotion": false
     },
     {
-      "name": "WhatsApp Image 2026-12-04 at 11.26.42 AM.jpg",
-      "duration": "",
-      "times": [],
-      "dates": [],
-      "expiry": "",
-      "towers": "t1c1,t1c2,t2c1,t2c2,t3c1,t3c2,t4c1,t4c2,t5c1,t5c2,club",
-      "paidPromotion": true
-    },
-    {
       "name": "Sales&service_camp_a4.jpg",
       "duration": "",
       "times": [],
@@ -250,15 +236,10 @@
       "paidPromotion": true
     },
     {
-      "name": "Special Movie Screening_ I’m Game.jpg",
+      "name": "Special Movie Screening_ Iâm Game.jpg",
       "duration": "",
       "times": [],
-      "dates": [
-        {
-          "startDate": "",
-          "endDate": "2026-12-05"
-        }
-      ],
+      "dates": [],
       "expiry": "",
       "towers": "t1c1,t1c2,t2c1,t2c2,t3c1,t3c2,t4c1,t4c2,t5c1,t5c2,club",
       "paidPromotion": false

@@ -82,3 +82,4 @@ t3c2 | 2026-12-21 09:00 | 2026-12-22 15:00 | LIFT MAINTENANCE | 10 Passenger Lif
 t4c1 | 2026-12-22 09:00 | 2026-12-23 15:00 | LIFT MAINTENANCE | 10 Passenger Lift (left) will be in maintenance on 23/12/2026, 10:30am to 3pm
 t4c2 | 2026-12-23 09:00 | 2026-12-24 15:00 | LIFT MAINTENANCE | 10 Passenger Lift (left) will be in maintenance on 24/12/2026, 10:30am to 3pm
 t5c1 | 2026-12-27 09:00 | 2026-12-28 15:00 | LIFT MAINTENANCE | 10 Passenger Lift (left) will be in maintenance on 28/12/2026, 10:30am to 3pm
+t5c2 | 2026-12-28 09:00 | 2026-12-29 15:00 | LIFT MAINTENANCE | 10 Passenger Lift (left) will be in maintenance on 29/12/2026, 10:30am to 3pm
